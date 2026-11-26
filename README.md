@@ -1,3 +1,7 @@
+## NOTE: The Free Plan Beta is closed. The Free Plan has been fully released and has been updated! All information below is outdated. Please [click here](https://qubitvpn.com) to visit the main website, where you'll be able to register for the Free Plan. Thank you!!
+
+
+
 # QubitVPN - Free Plan Beta
 
 QubitVPN is a powerful VPN and tunneling service that allows you to access secure networks, bypass restrictions, and expose your local services to the public internet. With the Free Plan Beta, users can get access to a free port on a public IP, enabling them to host websites, game servers, applications, and more, without the need for complex configurations.
